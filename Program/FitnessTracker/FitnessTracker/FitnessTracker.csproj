@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{AFAE29DF-ED61-4343-81DA-970221A012C1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>FitnessTracker</RootNamespace>
+    <AssemblyName>FitnessTracker</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CircularProgressBar, Version=2.8.0.16, Culture=neutral, PublicKeyToken=310fd07b25df79b3, processorArchitecture=MSIL">
+      <HintPath>..\packages\CircularProgressBar.2.8.0.16\lib\net40\CircularProgressBar.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WinFormAnimation, Version=1.6.0.4, Culture=neutral, PublicKeyToken=310fd07b25df79b3, processorArchitecture=MSIL">
+      <HintPath>..\packages\WinFormAnimation.1.6.0.4\lib\net40\WinFormAnimation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ActivityLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ActivityLog.Designer.cs">
+      <DependentUpon>ActivityLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ActivityManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ActivityManagement.Designer.cs">
+      <DependentUpon>ActivityManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CheckGoal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CheckGoal.Designer.cs">
+      <DependentUpon>CheckGoal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClsActivity.cs" />
+    <Compile Include="ClsUser.cs" />
+    <Compile Include="Cycling.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cycling.Designer.cs">
+      <DependentUpon>Cycling.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fitnesstracker.cs">
+      <DependentUpon>Fitnesstracker.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Fitnesstracker.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Fitnesstracker.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Information.Designer.cs">
+      <DependentUpon>Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JumpRope.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JumpRope.Designer.cs">
+      <DependentUpon>JumpRope.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginedStaffinformation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginedStaffinformation.Designer.cs">
+      <DependentUpon>LoginedStaffinformation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pushup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pushup.Designer.cs">
+      <DependentUpon>Pushup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SetGoal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SetGoal.Designer.cs">
+      <DependentUpon>SetGoal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Staff.cs" />
+    <Compile Include="StaffDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StaffDashboard.Designer.cs">
+      <DependentUpon>StaffDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StaffLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StaffLogin.Designer.cs">
+      <DependentUpon>StaffLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StaffManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StaffManagement.Designer.cs">
+      <DependentUpon>StaffManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Staffregister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Staffregister.Designer.cs">
+      <DependentUpon>Staffregister.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Swimming.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Swimming.Designer.cs">
+      <DependentUpon>Swimming.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserAccount.Designer.cs">
+      <DependentUpon>UserAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserActivityLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserActivityLog.Designer.cs">
+      <DependentUpon>UserActivityLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserLogin.Designer.cs">
+      <DependentUpon>UserLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManagement.Designer.cs">
+      <DependentUpon>UserManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserRegister.Designer.cs">
+      <DependentUpon>UserRegister.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Userwellcom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Userwellcom.Designer.cs">
+      <DependentUpon>Userwellcom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Walking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Walking.Designer.cs">
+      <DependentUpon>Walking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Yoga.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Yoga.Designer.cs">
+      <DependentUpon>Yoga.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ActivityLog.resx">
+      <DependentUpon>ActivityLog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ActivityManagement.resx">
+      <DependentUpon>ActivityManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CheckGoal.resx">
+      <DependentUpon>CheckGoal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cycling.resx">
+      <DependentUpon>Cycling.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Information.resx">
+      <DependentUpon>Information.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="JumpRope.resx">
+      <DependentUpon>JumpRope.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginedStaffinformation.resx">
+      <DependentUpon>LoginedStaffinformation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Pushup.resx">
+      <DependentUpon>Pushup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SetGoal.resx">
+      <DependentUpon>SetGoal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StaffDashboard.resx">
+      <DependentUpon>StaffDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StaffLogin.resx">
+      <DependentUpon>StaffLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StaffManagement.resx">
+      <DependentUpon>StaffManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Staffregister.resx">
+      <DependentUpon>Staffregister.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Swimming.resx">
+      <DependentUpon>Swimming.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserAccount.resx">
+      <DependentUpon>UserAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserActivityLog.resx">
+      <DependentUpon>UserActivityLog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserLogin.resx">
+      <DependentUpon>UserLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManagement.resx">
+      <DependentUpon>UserManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRegister.resx">
+      <DependentUpon>UserRegister.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Userwellcom.resx">
+      <DependentUpon>Userwellcom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Walking.resx">
+      <DependentUpon>Walking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Yoga.resx">
+      <DependentUpon>Yoga.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Fitnesstracker.xsc">
+      <DependentUpon>Fitnesstracker.xsd</DependentUpon>
+    </None>
+    <None Include="Fitnesstracker.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Fitnesstracker.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Fitnesstracker.xss">
+      <DependentUpon>Fitnesstracker.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jean-philippe-delberghe-75xPHEQBmvA-unsplash.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\phoenix.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-hide-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-show-password-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-geometric-pattern-white-gold-minimalist-creative-background-image_879782.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-administrator-male-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vertical-monitor-zr2k1t6u1eyuw35y.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pixlr-image-generator-5dcafad5-4723-487c-9e7a-1435eb785f56.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\545589.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2151394117.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pixlr-image-generator-8d36b07d-5cca-45bf-89a5-911ed80d4338.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pixlr-image-generator-5dcafad5-4723-487c-9e7a-1435eb785f561.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\79004443_2308-w056-n005-320B-p15-320.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-d-render-of-wall-mounted-sports-playground-bars-for-children-in-image_13558694.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sunset-silhouettes-trees-mountains-generative-ai.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wp3325889.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-1474306395-170667a.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\swimming_asthma_man_underwater_breathing.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Jim_David_Photo_306594_Sonoran_Preserve_exp07012019_b138e104-a58b-48a8-8fe7-938f362a76ee.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Community-rides-08.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\skipping-copy-e1568127526898.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iStock-1149242526_1590743557.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
